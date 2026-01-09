@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* common style */
+
+.text-color{
+    color: #0b0b5e;
+}
+.btn{
+    background-color: gray;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn:hover{
+    color: rgb(255, 255, 255);
+    background-color: #0b0b5e;
+    box-shadow: 0 0 5px #0b0b5e;
+}
+
+/* main Part style */
+
+.card{
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 20px;
+
+}
+.box{
+    flex: 1 1 100%;
+
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    border: 5px solid green;
+    border-radius: 8px;
+    box-shadow: 1px 1px 10px gold;
+    padding: 20px;
+}
+.image{
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+/* Break Point Using Media Queries */
+
+/* For device tablets */
+@media screen and (min-width: 768px){
+    .box{
+        flex: 1 1 calc(50% - 1rem);
+    }
+}
+
+
+/* For Device Laptop or Larges */
+@media screen and (min-width: 992px) {
+    .box{
+        flex: 1 1 calc(33.333% - 1rem);
+    }
+}
